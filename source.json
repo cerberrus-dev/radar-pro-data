@@ -1,9 +1,11 @@
 {
   "source": "https://download.geofabrik.de/russia-latest.osm.pbf",
-  "downloaded_utc": "2026-11-27T14:37:28.107184+00:00",
-  "md5": "d92baafd1ee620ccf966410d468e7a34",
-  "bytes": 4216223730,
+  "downloaded_utc": "2026-11-28T03:56:05.755839+00:00",
+  "md5": "8681a3edbdcd67618cb27a535d55fec3",
+  "bytes": 4216795722,
   "license": "ODbL 1.0",
+  "source_snapshot_utc": "2026-11-27T21:21:21Z",
+  "camera_csv_sha256": "8648be7f4568631b2fda721b0e27dcb92213424adf8738768e5b06621e8ca886",
   "attribution": "© OpenStreetMap contributors",
   "copyright": "https://www.openstreetmap.org/copyright",
   "selection": "nodes with highway=speed_camera; directions unknown"
